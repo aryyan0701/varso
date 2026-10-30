@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Varso House Brand Palette Tokens */
+  --color-heritage-navy: #1E2947;
+  --color-heritage-navy-deep: #161F36;
+  --color-warm-ivory: #FAF6E6;
+  --color-warm-ivory-surface: #F5F0DC;
+  --color-warm-ivory-elevated: #FCF9EE;
+  --color-warm-ceramic: #F3ECE0;
+  --color-soft-blush: #FCE5D9;
+  --color-dark-walnut: #281D17;
+  --color-candlelit-amber: #D19752;
+  --color-aged-brass: #BF9F6E;
+  --color-aged-brass-light: #CFB385;
+  --color-deep-foliage: #233226;
+
+  /* Navigation Height */
+  --nav-height: 88px;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --nav-height: 76px;
+  }
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 1rem);
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-warm-ivory);
+  color: var(--color-heritage-navy);
+  font-family: var(--font-roboto), system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Heading Typography: Google Sans throughout the whole site */
+h1, h2, h3, h4, h5, h6, .font-heading, .font-serif, .font-grotesk, .font-sans, .font-google-sans {
+  font-family: var(--font-google-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* Supportive Body Typography: Roboto */
+p, .font-body, .font-roboto {
+  font-family: var(--font-roboto), system-ui, sans-serif;
+}
+
+/* Subtle Film Grain Texture Overlay */
+.film-grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.028;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--color-aged-brass);
+  outline-offset: 3px;
+}
+
+/* Text Selection */
+::selection {
+  background-color: var(--color-soft-blush);
+  color: var(--color-heritage-navy);
+}
+
+/* Custom scrollbar hiding for horizontal tracks */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

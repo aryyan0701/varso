@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Architectural Dimension & Axis Datum Lines -->
+  <!-- Vertical Datum Axis Lines -->
+  <line x1="80" y1="40" x2="80" y2="320" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 4" opacity="0.35"/>
+  <line x1="300" y1="20" x2="300" y2="320" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 4" opacity="0.45"/>
+  <line x1="520" y1="40" x2="520" y2="320" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 4" opacity="0.35"/>
+
+  <!-- Horizontal Datum Reference Lines -->
+  <line x1="40" y1="300" x2="560" y2="300" stroke="currentColor" stroke-width="1.2" opacity="0.8"/>
+  <line x1="20" y1="306" x2="580" y2="306" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
+  <line x1="40" y1="168" x2="560" y2="168" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.35"/>
+  <line x1="40" y1="62" x2="560" y2="62" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.35"/>
+
+  <!-- Architectural Elevation Datum Notes -->
+  <text x="32" y="66" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" letter-spacing="1" opacity="0.6" text-anchor="end">+7.80m RIDGE</text>
+  <text x="32" y="172" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" letter-spacing="1" opacity="0.6" text-anchor="end">+4.20m EAVES</text>
+  <text x="32" y="304" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" letter-spacing="1" opacity="0.6" text-anchor="end">±0.00m FINISH</text>
+
+  <!-- Axis Bubbles -->
+  <circle cx="80" cy="340" r="10" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+  <text x="80" y="343" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" text-anchor="middle" opacity="0.8">A</text>
+  <circle cx="300" cy="340" r="10" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+  <text x="300" y="343" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" text-anchor="middle" opacity="0.8">B</text>
+  <circle cx="520" cy="340" r="10" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+  <text x="520" y="343" fill="currentColor" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="600" text-anchor="middle" opacity="0.8">C</text>
+
+  <!-- ========================================================
+       Main Indo-Portuguese Coastal Manor Elevation Profile
+  ======================================================== -->
+  <!-- Pitched Roof Lines & Eaves -->
+  <!-- Upper Ridge -->
+  <path d="M110 166 L300 62 L490 166" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M96 172 L300 58 L504 172" stroke="currentColor" stroke-width="0.9" opacity="0.7"/>
+
+  <!-- Roof Tile Texture Indications -->
+  <line x1="200" y1="116" x2="216" y2="170" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+  <line x1="248" y1="90" x2="258" y2="170" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+  <line x1="352" y1="90" x2="342" y2="170" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+  <line x1="400" y1="116" x2="384" y2="170" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
+
+  <!-- Central Pediment / Ridge Crest Ornament -->
+  <line x1="300" y1="58" x2="300" y2="44" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="300" cy="42" r="3" stroke="currentColor" stroke-width="1"/>
+
+  <!-- Attic Dormer / Oeil-de-boeuf Ventilation Window -->
+  <circle cx="300" cy="116" r="14" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="300" cy="116" r="8" stroke="currentColor" stroke-width="0.7" stroke-dasharray="2 2" opacity="0.6"/>
+  <line x1="300" y1="102" x2="300" y2="130" stroke="currentColor" stroke-width="0.8" opacity="0.7"/>
+  <line x1="286" y1="116" x2="314" y2="116" stroke="currentColor" stroke-width="0.8" opacity="0.7"/>
+
+  <!-- Main Villa Cornice & Entablature -->
+  <line x1="90" y1="174" x2="510" y2="174" stroke="currentColor" stroke-width="2"/>
+  <line x1="98" y1="180" x2="502" y2="180" stroke="currentColor" stroke-width="0.9" opacity="0.7"/>
+
+  <!-- Upper Story / Veranda Balustrade -->
+  <rect x="112" y="180" width="376" height="56" stroke="currentColor" stroke-width="1.2"/>
+  <line x1="112" y1="210" x2="488" y2="210" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+  <!-- Balustrade vertical spindles -->
+  <path d="M128 210 V236 M152 210 V236 M176 210 V236 M200 210 V236 M224 210 V236 M248 210 V236 M272 210 V236 M328 210 V236 M352 210 V236 M376 210 V236 M400 210 V236 M424 210 V236 M448 210 V236 M472 210 V236" stroke="currentColor" stroke-width="0.7" opacity="0.45"/>
+
+  <!-- Upper Floor Arched Fenestration (Left, Center, Right) -->
+  <!-- Left Upper Window -->
+  <path d="M144 206 V190 C144 182, 168 182, 168 190 V206 Z" stroke="currentColor" stroke-width="1.1"/>
+  <line x1="156" y1="183" x2="156" y2="206" stroke="currentColor" stroke-width="0.6" opacity="0.6"/>
+
+  <!-- Center Upper Double Doors / Archway -->
+  <path d="M280 236 V194 C280 184, 320 184, 320 194 V236" stroke="currentColor" stroke-width="1.3"/>
+  <path d="M284 196 C284 188, 316 188, 316 196 Z" stroke="currentColor" stroke-width="0.8" opacity="0.7"/>
+  <line x1="300" y1="187" x2="300" y2="236" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Right Upper Window -->
+  <path d="M432 206 V190 C432 182, 456 182, 456 190 V206 Z" stroke="currentColor" stroke-width="1.1"/>
+  <line x1="444" y1="183" x2="444" y2="206" stroke="currentColor" stroke-width="0.6" opacity="0.6"/>
+
+  <!-- Middle Stringcourse Beam -->
+  <line x1="102" y1="236" x2="498" y2="236" stroke="currentColor" stroke-width="1.8"/>
+
+  <!-- Ground Floor Veranda Loggia Columns & Arches -->
+  <!-- Outer perimeter walls -->
+  <rect x="108" y="236" width="384" height="64" stroke="currentColor" stroke-width="1.4"/>
+
+  <!-- Column A (Left) -->
+  <line x1="132" y1="236" x2="132" y2="300" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="138" y1="236" x2="138" y2="300" stroke="currentColor" stroke-width="1.6"/>
+
+  <!-- Column B (Mid-Left) -->
+  <line x1="216" y1="236" x2="216" y2="300" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="222" y1="236" x2="222" y2="300" stroke="currentColor" stroke-width="1.6"/>
+
+  <!-- Column C (Mid-Right) -->
+  <line x1="378" y1="236" x2="378" y2="300" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="384" y1="236" x2="384" y2="300" stroke="currentColor" stroke-width="1.6"/>
+
+  <!-- Column D (Right) -->
+  <line x1="462" y1="236" x2="462" y2="300" stroke="currentColor" stroke-width="1.6"/>
+  <line x1="468" y1="236" x2="468" y2="300" stroke="currentColor" stroke-width="1.6"/>
+
+  <!-- Ground Loggia Arches -->
+  <!-- Left Arch Bay -->
+  <path d="M138 266 C138 248, 216 248, 216 266" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M160 300 V272 C160 264, 194 264, 194 272 V300" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+
+  <!-- Central Grand Entrance Arch Bay -->
+  <path d="M222 260 C222 242, 378 242, 378 260" stroke-width="1.4"/>
+  <path d="M272 300 V256 C272 244, 328 244, 328 256 V300" stroke="currentColor" stroke-width="1.4"/>
+  <!-- Fanlight above main portal -->
+  <path d="M276 256 C276 248, 324 248, 324 256 Z" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+  <line x1="300" y1="246" x2="300" y2="256" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+  <line x1="300" y1="256" x2="300" y2="300" stroke="currentColor" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Right Arch Bay -->
+  <path d="M384 266 C384 248, 462 248, 462 266" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M406 300 V272 C406 264, 440 264, 440 272 V300" stroke="currentColor" stroke-width="0.9" opacity="0.8"/>
+
+  <!-- Entrance Plinth / Stone Steps -->
+  <line x1="252" y1="300" x2="348" y2="300" stroke="currentColor" stroke-width="1.4"/>
+  <line x1="246" y1="304" x2="354" y2="304" stroke="currentColor" stroke-width="1"/>
+  <line x1="240" y1="308" x2="360" y2="308" stroke="currentColor" stroke-width="0.8"/>
+</svg>
