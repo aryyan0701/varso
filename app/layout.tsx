@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Roboto } from "next/font/google";
+import "lenis/dist/lenis.css";
 import "./globals.css";
+import { SmoothScroll } from "@/components/SmoothScroll";
 
 // Main heading and UI font throughout the site: Google Sans
 const googleSans = localFont({
@@ -194,7 +196,9 @@ export default function RootLayout({
         {/* Filmic texture grain layer */}
         <div className="film-grain-overlay" aria-hidden="true" />
 
-        {children}
+        <SmoothScroll>
+          {children}
+        </SmoothScroll>
       </body>
     </html>
   );

@@ -103,6 +103,7 @@ export function CelebrationForm({ isOpen, onClose, presetOccasion = "Private din
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: shouldReduceMotion ? 1 : 0.96, y: shouldReduceMotion ? 0 : 15 }}
             transition={{ duration: shouldReduceMotion ? 0 : 0.3, ease: [0.16, 1, 0.3, 1] }}
+            data-lenis-prevent
             className="relative z-10 w-full max-w-[720px] max-h-[90dvh] overflow-y-auto bg-varso-ivory-elevated border border-varso-navy/15 rounded-xs p-6 sm:p-10 lg:p-12 shadow-2xl"
           >
             {/* Close Button */}

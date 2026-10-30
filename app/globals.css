@@ -34,6 +34,13 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Allow Lenis to control smooth scroll physics without native browser collision */
+html.lenis,
+html.lenis body {
+  height: auto;
+  scroll-behavior: auto !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

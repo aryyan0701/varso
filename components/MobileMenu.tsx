@@ -73,6 +73,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             animate={{ x: 0 }}
             exit={{ x: shouldReduceMotion ? 0 : "100%" }}
             transition={{ type: "tween", duration: shouldReduceMotion ? 0 : 0.35, ease: [0.16, 1, 0.3, 1] }}
+            data-lenis-prevent
             className="fixed top-0 right-0 z-[1000] w-full max-w-[420px] h-[100dvh] bg-varso-ivory-elevated shadow-drawer flex flex-col justify-between overflow-y-auto lg:hidden"
             aria-label="Mobile Navigation Drawer"
             role="dialog"
