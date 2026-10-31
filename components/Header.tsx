@@ -139,17 +139,30 @@ export function Header() {
             <button
               type="button"
               onClick={() => setIsMenuOpen(true)}
-              className={`lg:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5 rounded-xs border transition-colors ${isScrolled
+              className={`lg:hidden w-10 h-10 inline-flex items-center justify-center rounded-xs border transition-colors cursor-pointer ${
+                isScrolled
                   ? "border-varso-navy/20 text-varso-navy hover:bg-varso-navy/5"
-                  : "border-varso-ivory/25 text-varso-ivory hover:bg-varso-ivory/10"
-                }`}
+                  : "border-varso-ivory/30 text-varso-ivory bg-varso-navy-deep/40 backdrop-blur-sm hover:bg-varso-ivory/15"
+              }`}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-nav-drawer"
-              aria-label="Toggle navigation drawer"
+              aria-label="Open navigation menu"
             >
-              <span className="w-4.5 h-[1.5px] bg-currentColor transition-transform" />
-              <span className="w-4.5 h-[1.5px] bg-currentColor transition-transform" />
-              <span className="w-4.5 h-[1.5px] bg-currentColor transition-transform" />
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="4" y1="7" x2="20" y2="7" />
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <line x1="4" y1="17" x2="20" y2="17" />
+              </svg>
             </button>
           </div>
         </div>
