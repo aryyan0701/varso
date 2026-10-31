@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useCallback } from "react";
+import React, { useState, useCallback, useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence, useReducedMotion, type Variants } from "framer-motion";
 
@@ -51,6 +51,7 @@ export function HouseSection() {
   const shouldReduceMotion = useReducedMotion();
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
 
   const nextSlide = useCallback(() => {
     setDirection(1);
@@ -67,6 +68,18 @@ export function HouseSection() {
     setDirection(index > current ? 1 : -1);
     setCurrent(index);
   };
+
+  // Auto-scroll: advance slides automatically every 5 seconds (pausing on hover/touch)
+  useEffect(() => {
+    if (isPaused || shouldReduceMotion) return;
+
+    const timer = setInterval(() => {
+      setDirection(1);
+      setCurrent((prev) => (prev + 1) % HOUSE_SLIDES.length);
+    }, 5000);
+
+    return () => clearInterval(timer);
+  }, [isPaused, shouldReduceMotion, current]);
 
   const slideVariants: Variants = {
     enter: (dir: number) => ({
@@ -182,7 +195,13 @@ export function HouseSection() {
           </div>
 
           {/* Viewport with Living Photograph Carousel */}
-          <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] overflow-hidden bg-varso-navy-deep select-none">
+          <div
+            className="relative w-full aspect-[16/10] sm:aspect-[16/9] overflow-hidden bg-varso-navy-deep select-none"
+            onMouseEnter={() => setIsPaused(true)}
+            onMouseLeave={() => setIsPaused(false)}
+            onTouchStart={() => setIsPaused(true)}
+            onTouchEnd={() => setIsPaused(false)}
+          >
             <AnimatePresence initial={false} custom={direction}>
               <motion.div
                 key={HOUSE_SLIDES[current].id}
@@ -195,7 +214,9 @@ export function HouseSection() {
                 drag="x"
                 dragConstraints={{ left: 0, right: 0 }}
                 dragElastic={0.2}
+                onDragStart={() => setIsPaused(true)}
                 onDragEnd={(_, { offset, velocity }) => {
+                  setIsPaused(false);
                   const swipe = Math.abs(offset.x) > 50 || Math.abs(velocity.x) > 500;
                   if (swipe) {
                     if (offset.x > 0) {
