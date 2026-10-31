@@ -277,9 +277,8 @@ export function SignatureDishes() {
 
                   {/* Visual Frame */}
                   <div
-                    className={`relative w-full aspect-[4/3] rounded-xs overflow-hidden mb-5 shadow-elevated ${
-                      isOdd ? "bg-varso-walnut" : "bg-varso-ceramic"
-                    }`}
+                    className={`relative w-full aspect-[4/3] rounded-xs overflow-hidden mb-5 shadow-elevated ${isOdd ? "bg-varso-walnut" : "bg-varso-ceramic"
+                      }`}
                   >
                     <Image
                       src={dish.image}
@@ -289,9 +288,8 @@ export function SignatureDishes() {
                       className="object-cover transition-transform duration-1000 group-hover:scale-105 pointer-events-none"
                     />
                     <div
-                      className={`absolute inset-2.5 border pointer-events-none ${
-                        isOdd ? "border-varso-ivory/30" : "border-varso-navy/15"
-                      }`}
+                      className={`absolute inset-2.5 border pointer-events-none ${isOdd ? "border-varso-ivory/30" : "border-varso-navy/15"
+                        }`}
                       aria-hidden="true"
                     />
                   </div>
