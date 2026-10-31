@@ -4,11 +4,11 @@ import { BRAND, LINKS, NAV_LINKS } from "@/lib/constants";
 
 export function Footer() {
   return (
-    <footer className="w-full bg-[#FAF6EB] text-varso-navy" role="contentinfo">
+    <footer className="w-full bg-varso-ivory text-varso-navy" role="contentinfo">
 
 
       {/* Bottom Footer Bar — Layout & Styling matching reference */}
-      <div className="w-full text-varso-navy pt-12 sm:pt-16 lg:pt-20">
+      <div className="w-full text-varso-navy pt-12 sm:pt-16 lg:pt-12">
         <div className="max-w-container-max mx-auto px-5 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-start">
 

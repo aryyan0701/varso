@@ -107,7 +107,7 @@ export function HouseSection() {
   return (
     <section
       id="house"
-      className="relative bg-varso-navy text-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden border-t border-b border-varso-ivory/10 scroll-mt-28"
+      className="relative bg-varso-navy text-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden border-t border-b border-varso-ivory/10 scroll-mt-[76px] lg:scroll-mt-[84px]"
       aria-label="The House — Heritage & Gathering"
     >
       {/* Background Architectural Grid Texture */}

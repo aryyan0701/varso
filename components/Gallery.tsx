@@ -7,7 +7,7 @@ export function Gallery() {
   return (
     <section
       id="gallery"
-      className="relative bg-varso-ivory bg-varso-navy py-16 sm:py-24 lg:py-28 overflow-hidden border-b border-varso-navy/10 scroll-mt-28"
+      className="relative bg-varso-ivory bg-varso-navy py-16 sm:py-24 lg:py-28 overflow-hidden border-b border-varso-navy/10 scroll-mt-[76px] lg:scroll-mt-[84px]"
       aria-label="Moments at the House — Gallery"
     >
       <div className="max-w-container-max mx-auto px-5 sm:px-8 lg:px-12">
@@ -15,7 +15,7 @@ export function Gallery() {
         <div className="flex flex-col items-start max-w-[680px] mb-12 sm:mb-16">
           <span className="font-grotesk text-xs font-semibold tracking-widest uppercase text-varso-ivory/60 mb-4 flex items-center gap-3">
             <span className="inline-block w-4 h-[1px] bg-varso-brass" aria-hidden="true" />
-            <span>GALLERY · THE HOUSE ARCHIVE</span>
+            <span>GALLERY</span>
           </span>
           <h2 className="font-serif text-[2.35rem] sm:text-[3.25rem] lg:text-[3.85rem] font-normal leading-[1.12] tracking-tight text-varso-ivory">
             Moments at the House.
@@ -43,7 +43,7 @@ export function Gallery() {
                     {BRAND.poeticStatement}
                   </p>
                   <span className="font-grotesk text-[10px] tracking-widest uppercase text-varso-navy/50 mt-3">
-                    Varso House · Dumas
+                    Varso House
                   </span>
                 </div>
               );
@@ -84,7 +84,7 @@ export function Gallery() {
             href={LINKS.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 font-grotesk text-xs font-semibold uppercase tracking-wider text-varso-ivory py-2 group hover:text-varso-walnut transition-colors"
+            className="inline-flex items-center gap-3 font-grotesk text-xs font-semibold uppercase tracking-wider text-varso-ivory py-2 group hover:text-varso-brass transition-colors"
             id="gallery-instagram-follow"
           >
             <svg

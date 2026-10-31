@@ -206,7 +206,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "parlour",
     type: "image",
-    image: "/images/celebrations.jpg",
+    image: "/images/celebrations.png",
     alt: "Dining room with arched windows, ambient candlelight and table settings",
     title: "Late dinners",
     meta: "Arched Window Parlour",

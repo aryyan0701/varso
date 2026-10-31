@@ -5,7 +5,7 @@ export function WelcomeSection() {
   return (
     <section
       id="welcome"
-      className="relative bg-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden scroll-mt-28"
+      className="relative bg-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden scroll-mt-[76px] lg:scroll-mt-[84px]"
       aria-label="Welcome to Varso"
     >
       <div className="max-w-container-max mx-auto px-5 sm:px-8 lg:px-12">

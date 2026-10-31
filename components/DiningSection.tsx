@@ -7,7 +7,7 @@ export function DiningSection() {
   return (
     <section
       id="dining"
-      className="relative bg-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden border-b border-varso-navy/10 scroll-mt-28"
+      className="relative bg-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden border-b border-varso-navy/10 scroll-mt-[76px] lg:scroll-mt-[84px]"
       aria-label="The Table — Progressive Vegetarian Dining"
     >
       <div className="max-w-container-max mx-auto px-5 sm:px-8 lg:px-12">

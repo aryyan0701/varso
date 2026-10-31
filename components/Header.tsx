@@ -37,7 +37,7 @@ export function Header() {
         });
       },
       {
-        rootMargin: "-25% 0px -55% 0px",
+        rootMargin: "-80px 0px -65% 0px",
         threshold: 0,
       }
     );

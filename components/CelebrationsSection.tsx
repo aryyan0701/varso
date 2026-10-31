@@ -43,7 +43,7 @@ export function CelebrationsSection() {
     <>
       <section
         id="celebrations"
-        className="relative bg-varso-ivory overflow-hidden border-b border-varso-navy/10 scroll-mt-28"
+        className="relative bg-varso-ivory overflow-hidden border-b border-varso-navy/10 scroll-mt-[76px] lg:scroll-mt-[84px]"
         aria-label="Celebrations at Varso"
       >
         {/* Full-Width Immersive Visual Gateway */}
@@ -114,9 +114,9 @@ export function CelebrationsSection() {
                   <span className="font-grotesk text-xs font-semibold tracking-widest uppercase text-varso-brass block">
                     OCCASION TYPES
                   </span>
-                  <span className="font-grotesk text-[10px] tracking-wider uppercase text-varso-navy/50 hidden lg:inline-block">
+                  {/* <span className="font-grotesk text-[10px] tracking-wider uppercase text-varso-navy/50 hidden lg:inline-block">
                     Hover to preview
-                  </span>
+                  </span> */}
                 </div>
 
                 <div
@@ -133,26 +133,23 @@ export function CelebrationsSection() {
                         type="button"
                         onMouseEnter={(e) => handleMouseEnter(occ, e)}
                         onClick={() => openWithOccasion(occ.name)}
-                        className={`w-full flex items-center justify-between py-4 sm:py-5 border-b border-varso-navy/10 text-left transition-all duration-300 group relative ${
-                          isHovered
+                        className={`w-full flex items-center justify-between py-4 sm:py-5 border-b border-varso-navy/10 text-left transition-all duration-300 group relative ${isHovered
                             ? "border-varso-brass/50 bg-varso-ceramic/35 px-3 -mx-3 rounded-xs"
                             : "px-0"
-                        }`}
+                          }`}
                         role="listitem"
                       >
                         <div className="flex items-center gap-4 sm:gap-6 min-w-0 pr-3">
                           <span
-                            className={`font-grotesk text-xs tracking-wider transition-colors duration-300 ${
-                              isHovered ? "text-varso-brass font-semibold" : "text-varso-navy/40"
-                            }`}
+                            className={`font-grotesk text-xs tracking-wider transition-colors duration-300 ${isHovered ? "text-varso-brass font-semibold" : "text-varso-navy/40"
+                              }`}
                           >
                             {occ.index}
                           </span>
                           <div className="flex flex-col min-w-0">
                             <span
-                              className={`font-serif text-xl sm:text-2xl transition-all duration-300 text-varso-navy ${
-                                isHovered ? "translate-x-1 font-medium text-varso-navy-deep" : ""
-                              }`}
+                              className={`font-serif text-xl sm:text-2xl transition-all duration-300 text-varso-navy ${isHovered ? "translate-x-1 font-medium text-varso-navy-deep" : ""
+                                }`}
                             >
                               {occ.name}
                             </span>
@@ -177,18 +174,16 @@ export function CelebrationsSection() {
 
                           <div className="flex items-center gap-2">
                             <span
-                              className={`font-grotesk text-[10px] tracking-wider uppercase text-varso-brass hidden sm:inline-block transition-opacity duration-300 ${
-                                isHovered ? "opacity-100" : "opacity-0"
-                              }`}
+                              className={`font-grotesk text-[10px] tracking-wider uppercase text-varso-brass hidden sm:inline-block transition-opacity duration-300 ${isHovered ? "opacity-100" : "opacity-0"
+                                }`}
                             >
                               Enquire
                             </span>
                             <svg
-                              className={`w-5 h-5 transition-all duration-300 ${
-                                isHovered
+                              className={`w-5 h-5 transition-all duration-300 ${isHovered
                                   ? "text-varso-brass translate-x-1"
                                   : "text-varso-navy/40 group-hover:text-varso-brass group-hover:translate-x-1"
-                              }`}
+                                }`}
                               viewBox="0 0 24 24"
                               fill="none"
                               stroke="currentColor"

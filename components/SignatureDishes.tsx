@@ -196,11 +196,11 @@ export function SignatureDishes() {
   return (
     <section
       id="signature-dishes"
-      className="relative bg-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden border-b border-varso-navy/10 scroll-mt-28"
+      className="relative bg-varso-ivory py-20 sm:py-28 lg:py-36 overflow-hidden border-b border-varso-navy/10 scroll-mt-[76px] lg:scroll-mt-[84px]"
       aria-label="Signature Dishes — A Curated Edit"
     >
       {/* Anchor for #menu */}
-      <span id="menu" className="absolute top-0 left-0 w-[1px] h-[1px] opacity-0 pointer-events-none -scroll-mt-28" aria-hidden="true" />
+      <span id="menu" className="absolute top-0 left-0 w-[1px] h-[1px] opacity-0 pointer-events-none -scroll-mt-[76px] lg:-scroll-mt-[84px]" aria-hidden="true" />
 
       <div className="max-w-container-max mx-auto px-5 sm:px-8 lg:px-12">
         {/* Header Row */}
@@ -270,9 +270,9 @@ export function SignatureDishes() {
                     <span className="font-grotesk text-xs font-semibold tracking-wider text-varso-brass">
                       {dish.number}
                     </span>
-                    {/* <span className="font-grotesk text-[10px] tracking-widest uppercase text-varso-navy/50">
+                    <span className="font-grotesk text-[10px] tracking-widest uppercase text-varso-navy/50">
                       {dish.edition}
-                    </span> */}
+                    </span>
                   </div>
 
                   {/* Visual Frame */}
@@ -315,8 +315,8 @@ export function SignatureDishes() {
             “Made for long conversations and one more course.”
           </p>
           <a
-            href="#menu"
-            onClick={handleFullMenuClick}
+            href="https://drive.google.com/file/d/1CVTswnmCNQPU7hOWNa7ztO98R5bY_Eqz/view"
+            target="_blank"
             className="inline-flex items-center justify-center px-8 py-3.5 bg-transparent text-varso-navy font-grotesk text-xs font-semibold uppercase tracking-wider rounded-xs border border-varso-navy hover:bg-varso-navy hover:text-varso-ivory transition-all shadow-sm"
             id="dishes-full-menu-btn"
           >
