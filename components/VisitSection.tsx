@@ -119,7 +119,7 @@ export function VisitSection() {
               aria-label="Varso House architectural courtyard and arrival orientation"
             >
               <Image
-                src="/images/house-exterior.jpg"
+                src="/images/cta.png"
                 alt="Dusk photograph of Varso House coastal residence in Dumas, Surat"
                 fill
                 sizes="(max-width: 1024px) 100vw, 45vw"

@@ -168,7 +168,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "exterior",
     type: "image",
-    image: "/images/house-exterior.jpg",
+    image: "/images/house-exterior.png",
     alt: "Varso House architectural exterior with lit veranda arched colonnades at dusk",
     title: "The Main House",
     meta: "Dusk Exterior · Dumas",
@@ -217,7 +217,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "celebration",
     type: "image",
-    image: "/images/celebration-event.jpg",
+    image: "/images/celebration2.webp",
     alt: "Intimate evening celebration in the courtyard of Varso House",
     title: "Celebrations",
     meta: "Courtyard Evenings",
@@ -228,7 +228,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "plated",
     type: "image",
-    image: "/images/dining-main-dish.jpg",
+    image: "/images/cake.png",
     alt: "Artisanal seared A2 Gir cow paneer with saffron emulsion on dark stoneware",
     title: "At the table",
     meta: "Progressive Culinary Craft",
